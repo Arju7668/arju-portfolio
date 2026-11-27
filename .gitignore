@@ -1,0 +1,41 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+config/database.php
+
+# Uploaded user files
+uploads/profile/*
+uploads/projects/*
+uploads/resume/*
+uploads/certifications/*
+uploads/settings/*
+
+# Keep upload folder structure
+!uploads/profile/.gitkeep
+!uploads/projects/.gitkeep
+!uploads/resume/.gitkeep
+!uploads/certifications/.gitkeep
+!uploads/settings/.gitkeep
+
+!uploads/profile/.htaccess
+!uploads/projects/.htaccess
+!uploads/resume/.htaccess
+!uploads/certifications/.htaccess
+!uploads/settings/.htaccess
+
+# Temporary and backup files
+*.log
+*.tmp
+*.bak
+*.old
+*.sql
+*.zip
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
